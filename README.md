@@ -22,6 +22,10 @@ I keep servers fast, secure and backed up: cPanel/WHM, Plesk, Nginx, Apache, PHP
 | [linux-server-hardening](https://github.com/Arootinshahbazian/linux-server-hardening) | A read-only audit script and checklist for a new Linux server |
 | [nginx-php-fpm-configs](https://github.com/Arootinshahbazian/nginx-php-fpm-configs) | Nginx + PHP-FPM examples and a 502 Bad Gateway checklist |
 | [server-health-check](https://github.com/Arootinshahbazian/server-health-check) | One command for CPU, memory, disk, services and SSL expiry |
+| [windows-server-powershell](https://github.com/Arootinshahbazian/windows-server-powershell) | Read-only PowerShell checks: health, failed logons (4625), restart history, open ports |
+| [mail-dns-check](https://github.com/Arootinshahbazian/mail-dns-check) | SPF, DKIM, DMARC, PTR and blocklist check for a domain's mail |
+| [wp-cli-toolkit](https://github.com/Arootinshahbazian/wp-cli-toolkit) | Read-only WordPress health and security check with WP-CLI |
+| [access-log-report](https://github.com/Arootinshahbazian/access-log-report) | Nginx/Apache access log report: status codes, top IPs and URLs, 5xx, attack probes |
 
 ## Selected articles
 
