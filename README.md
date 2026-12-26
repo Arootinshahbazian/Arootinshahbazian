@@ -26,6 +26,7 @@ I keep servers fast, secure and backed up: cPanel/WHM, Plesk, Nginx, Apache, PHP
 | [mail-dns-check](https://github.com/Arootinshahbazian/mail-dns-check) | SPF, DKIM, DMARC, PTR and blocklist check for a domain's mail |
 | [wp-cli-toolkit](https://github.com/Arootinshahbazian/wp-cli-toolkit) | Read-only WordPress health and security check with WP-CLI |
 | [access-log-report](https://github.com/Arootinshahbazian/access-log-report) | Nginx/Apache access log report: status codes, top IPs and URLs, 5xx, attack probes |
+| [fail2ban-configs](https://github.com/Arootinshahbazian/fail2ban-configs) | Commented fail2ban jails for SSH, Nginx and WordPress logins, with a tested filter |
 
 ## Selected articles
 
